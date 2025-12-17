@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://allclean.com.br/sitemap.xml
