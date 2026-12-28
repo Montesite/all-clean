@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>Demonstração de Vitrine - All Clean</title>
+    <meta name="description" content="Confira nossa vitrine completa de produtos">
+    <meta name="robots" content="index, follow">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="./images/logo.png">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Estilos específicos da Vitrine */
+        html,
+        body {
+            overflow: hidden;
+            /* Sem scroll na página principal */
+            height: 100vh;
+            margin: 0;
+            padding: 0;
+            width: 100%;
+        }
+
+        /* Iframe */
+        iframe {
+            position: fixed;
+            top: 80px;
+            bottom: 63px;
+            left: 0;
+            right: 0;
+            width: 100%;
+            height: calc(100vh - 143px);
+            /* 100vh - 80px - 63px */
+            border: none;
+            overflow-y: auto;
+            z-index: 0;
+        }
+
+        /* Utility class h-20 requested */
+        .h-20 {
+            height: 80px !important;
+        }
+
+        /* Garantir que o header fique acima do iframe */
+        .header {
+            z-index: 10;
+        }
+    </style>
+<script async src="https://montesite.com.br/analytics.js" data-id="G-ZBDPNNVPXG"></script>
+</head>
+
+<body class="selection-primary">
+
+    <!-- Header fixo no topo -->
+    <header class="header h-20">
+        <div class="header-inner">
+            <div class="flex items-center gap-3">
+                <a href="index.html">
+                    <img src="./images/logo.png" alt="Logo All Clean"
+                        style="height: 3rem; width: auto; border-radius: 0.375rem; object-fit: contain;">
+                </a>
+            </div>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex gap-8 items-center">
+                <a class="nav-link" href="index.html#home">Home</a>
+                <a class="nav-link" href="index.html#sobre">Sobre</a>
+                <a class="nav-link" href="index.html#produtos">Produtos</a>
+                <a class="nav-link" href="vitrine.html" style="color: var(--primary);">Vitrine</a>
+                <a class="nav-link" href="index.html#contato">Contato</a>
+            </nav>
+
+            <!-- Actions -->
+            <div class="flex items-center gap-4">
+                <a href="https://wa.me/5512988395939" target="_blank" class="btn-whatsapp-header">
+                    <span class="material-symbols-outlined">chat</span>
+                    WhatsApp
+                </a>
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="mobile-menu-btn md:hidden">
+                    <span class="material-symbols-outlined" style="font-size: 1.875rem;">menu</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Drawer -->
+    <div id="mobile-menu">
+        <div id="mobile-drawer-content" onclick="event.stopPropagation()">
+            <div class="flex items-center justify-between"
+                style="border-bottom: 1px solid #f3f4f6; padding-bottom: 1rem;">
+                <span style="font-size: 1.25rem; font-weight: 700; color: var(--primary);">Menu</span>
+                <button id="close-menu-btn" style="padding: 0.5rem; color: #6b7280;">
+                    <span class="material-symbols-outlined">close</span>
+                </button>
+            </div>
+
+            <nav style="display: flex; flex-direction: column; gap: 0.5rem;">
+                <a class="mobile-nav-link" href="index.html#home">
+                    <span class="material-symbols-outlined">home</span>
+                    Home
+                </a>
+                <a class="mobile-nav-link" href="index.html#sobre">
+                    <span class="material-symbols-outlined">info</span>
+                    Sobre
+                </a>
+                <a class="mobile-nav-link" href="index.html#produtos">
+                    <span class="material-symbols-outlined">inventory_2</span>
+                    Produtos
+                </a>
+                <a class="mobile-nav-link" href="vitrine.html"
+                    style="color: var(--primary); background-color: rgba(15, 47, 92, 0.05);">
+                    <span class="material-symbols-outlined">storefront</span>
+                    Vitrine
+                </a>
+                <a class="mobile-nav-link" href="index.html#contato">
+                    <span class="material-symbols-outlined">contacts</span>
+                    Contato
+                </a>
+            </nav>
+
+            <div style="margin-top: auto; border-top: 1px solid #f3f4f6; padding-top: 1.5rem;">
+                <a href="https://wa.me/5512988395939" target="_blank"
+                    style="display: flex; align-items: center; justify-content: center; gap: 0.5rem; width: 100%; height: 3rem; background-color: var(--highlight); color: white; font-weight: 700; border-radius: var(--radius-xl); box-shadow: var(--shadow-lg);">
+                    <span class="material-symbols-outlined">chat</span>
+                    WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Iframe Dinâmico -->
+    <iframe src="https://allcleanubatuba.egestor.com.br/vitrine/" title="Vitrine All Clean"></iframe>
+
+    <!-- Badge Inferior Fixo -->
+    <div id="montesite-footer-badge"></div>
+    <script src="https://api.montesite.com.br/functions/v1/get-footer-iframe"></script>
+
+    <!-- Script Principal -->
+    <script src="script.js"></script>
+</body>
+
+</html>

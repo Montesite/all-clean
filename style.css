@@ -564,7 +564,7 @@ button {
 /* Why Choose Us (Dark) */
 .bg-dark-section {
     background-color: var(--bg-dark);
-    background-image: linear-gradient(rgba(11, 17, 32, 0.9), rgba(11, 17, 32, 0.95)), url('./why-choose-us-bg.jpg');
+    background-image: linear-gradient(rgba(11, 17, 32, 0.9), rgba(11, 17, 32, 0.95)), url('./images/why-choose-us-bg.jpg');
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
